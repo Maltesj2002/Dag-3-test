@@ -35,7 +35,7 @@ Then run a demo:
 python scripts/demo/01_config_and_mqtt.py
 python scripts/demo/02_mqtt_subscribe.py
 python scripts/demo/02_geo_crs_transforms.py
-python scripts/demo/03_folium_map_city_hall.py
+python scripts/demo/03_weather_walkers.py
 ```
 
 ## Demo scripts
@@ -56,7 +56,8 @@ python scripts/demo/03_folium_map_city_hall.py
   - shows both `transform_xy(...)` and `wgs2utm(...)` / `utm2wgs(...)`
   - requires: `pip install -e ".[geo]"`
 
-- `03_folium_map_city_hall.py`
-  - builds an anymap-ts map in WGS84 (no transforms)
-  - saves `copenhagen_city_hall_map.html`
-  - requires: `pip install -e ".[notebooks]"` (or `pip install anymap-ts[all]`)
+- `03_weather_walkers.py`
+  - runs a real-time weather + walking simulation near Trianglen
+  - random walks in sunny weather
+  - routes people to nearest coffee shop in rain
+  - requires: `pip install -e ".[notebooks]"`

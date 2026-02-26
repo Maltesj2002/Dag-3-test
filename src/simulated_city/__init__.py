@@ -19,6 +19,16 @@ from .geo import (
 	utm2wgs,
 )
 from .mqtt import MqttConnector, MqttPublisher
+from .weather_walkers import (
+	DEFAULT_COFFEE_SHOPS,
+	TRIANGLEN_LAT,
+	TRIANGLEN_LON,
+	WeatherWalkersConfig,
+	WeatherWalkersSimulation,
+	build_live_map,
+	refresh_live_map,
+	run_realtime_loop,
+)
 
 __all__ = [
 	"AppConfig",
@@ -34,4 +44,12 @@ __all__ = [
 	"utm2wgs",
 	"MqttConnector",
 	"MqttPublisher",
+	"TRIANGLEN_LAT",
+	"TRIANGLEN_LON",
+	"DEFAULT_COFFEE_SHOPS",
+	"WeatherWalkersConfig",
+	"WeatherWalkersSimulation",
+	"build_live_map",
+	"refresh_live_map",
+	"run_realtime_loop",
 ]
